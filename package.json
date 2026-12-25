@@ -1,0 +1,24 @@
+{
+  "name": "yt-downloader",
+  "version": "1.0.0",
+  "description": "Modern web app for downloading YouTube videos and audio in high quality",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.2.0",
+    "youtube-dl-exec": "^3.0.2"
+  },
+  "allowScripts": {
+    "ffmpeg-static@5.3.0": true,
+    "youtube-dl-exec@3.1.20": true
+  }
+}
